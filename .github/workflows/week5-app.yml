@@ -45,7 +45,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
       - uses: docker/build-push-action@v6
         with:
-          context: week5-python-app
+          context: week5-app
           push: true
           tags: |
             ${{ steps.name.outputs.image }}:${{ github.sha }}
