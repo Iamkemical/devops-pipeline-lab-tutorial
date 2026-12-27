@@ -52,7 +52,7 @@ def index():
     total = count_visit()
     version = os.environ.get("APP_VERSION", "dev")
     return (
-        "<h1>Devops Week 5 app</h1>"
+        "<h1>Devops Week 5 app, deployed by GitHub Actions</h1>"
         f"<p>Visits: {total}</p>"
         f"<p>Version: {version}</p>"
           )
